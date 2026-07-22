@@ -1,0 +1,16 @@
+# Backend
+backend/venv/
+backend/.idea/
+backend/__pycache__/
+
+# Dataset
+backend/dataset_v2/
+backend/dataset_resized/
+
+# Frontend
+frontend/node_modules/
+frontend/.idea/
+
+# OS
+.DS_Store
+Thumbs.db
